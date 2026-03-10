@@ -1,0 +1,28 @@
+{
+  "style_summary": "Short, punchy sentences. Uses rhetorical questions. Technical but accessible. No emojis. Lowercase casual tone. Often shares specific numbers or results.",
+  "examples": [
+    {
+      "text": "the best cold emails i've sent had zero ask in them. just genuine observations about their product. replies came naturally.",
+      "is_reply": false
+    },
+    {
+      "text": "built something similar — the trick was caching embeddings locally instead of hitting the API every time. cut latency by 80%",
+      "is_reply": true,
+      "context": "someone asked about RAG performance"
+    },
+    {
+      "text": "people overcomplicate this. write down your three constraints, pick the simplest thing that satisfies all three. done.",
+      "is_reply": false
+    },
+    {
+      "text": "this is exactly why i moved off hosted solutions. control your own infra, know your own costs.",
+      "is_reply": true,
+      "context": "discussion about vendor lock-in"
+    },
+    {
+      "text": "what's the actual bottleneck though? usually it's not the model, it's the retrieval step.",
+      "is_reply": true,
+      "context": "someone complaining about slow AI responses"
+    }
+  ]
+}
